@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>김휘윤 · 조용한 산책 지도</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <p class="header__label">About Me</p>
+    <h1 class="header__title">김휘윤</h1>
+    <p class="header__desc">
+      Designer · 조용한 곳을 천천히 걸어다니는 것을 좋아합니다.<br>
+      통영의 바닷바람과 한적한 길 위에서 영감을 받곤 해요.
+    </p>
+  </header>
+
+  <main class="main">
+    <aside class="sidebar">
+      <h2 class="sidebar__title">나의 장소</h2>
+      <ul class="place-list" id="placeList"></ul>
+    </aside>
+
+    <div id="map" class="map" aria-label="김휘윤 소개 지도"></div>
+  </main>
+
+  <footer class="footer">
+    <span>6곳의 장소 · Leaflet · OpenStreetMap</span>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
